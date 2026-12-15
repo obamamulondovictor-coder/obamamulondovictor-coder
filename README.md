@@ -1,31 +1,31 @@
 <div align="center">
 
 <!-- CUSTOMIZE: Replace banner if desired -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1a1f29&height=180&section=header&text=OBAMA%20MULONDO%20VICTOR&fontSize=42&fontColor=00ff9c&fontAlignY=40&animation=fadeIn&desc=Software%20Developer%20%7C%20Web%20%26%20Automation%20%7C%20Frontend%20Engineer&descAlignY=62&descSize=16&descColor=8b949e" width="100%" alt="Obama Mulondo Victor banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1a1f29&height=180&section=header&text=VICTOR_DEV.RW&fontSize=42&fontColor=00ff9c&fontAlignY=40&animation=fadeIn&desc=Full-Stack%20Developer%20%7C%20Web%20Architectures%20%7C%20Secure%20Backends&descAlignY=62&descSize=16&descColor=8b949e" width="100%" alt="Victor_dev.rw banner" />
 
 <br/>
 
-<a href="https://github.com/OBAMAMULONDO">
-  <img src="https://readme-typing-svg.demolab.com/?lines=Software+Developer;Web+Developer;Frontend+Engineer;JavaScript+%26+TypeScript;Python+%26+Automation;Clean+UI+Builder;Creative+Problem+Solver&font=Fira+Code&center=true&width=560&height=45&color=00FF9C&vCenter=true&size=22&pause=1200&background=00000000" alt="Typing animation" />
+<a href="https://github.com/obamamulondovictor-coder">
+  <img src="https://readme-typing-svg.demolab.com/?lines=Full-Stack+Developer;Web+Architect;Frontend+Engineer;Vue+%26+TypeScript;Node.js+Backends;Figma+to+Code;Creative+Problem+Solver&font=Fira+Code&center=true&width=560&height=45&color=00FF9C&vCenter=true&size=22&pause=1200&background=00000000" alt="Typing animation" />
 </a>
 
-<sub>Building clean, efficient web experiences — with smooth animations and solid code.</sub>
+<sub>Building scalable web architectures and secure backend systems.</sub>
 
 <br/><br/>
 
 <!-- Social / contact badges -->
-<a href="https://github.com/OBAMAMULONDO"><img src="https://img.shields.io/badge/GitHub-OBAMAMULONDO-0d1117?style=for-the-badge&logo=github&logoColor=00ff9c" alt="GitHub"/></a>
-<a href="mailto:obamamulondo6@gmail.com"><img src="https://img.shields.io/badge/Email-obamamulondo6%40gmail.com-0d1117?style=for-the-badge&logo=gmail&logoColor=00ff9c" alt="Email"/></a>
+<a href="https://github.com/obamamulondovictor-coder"><img src="https://img.shields.io/badge/GitHub-obamamulondovictor-coder-0d1117?style=for-the-badge&logo=github&logoColor=00ff9c" alt="GitHub"/></a>
+<a href="mailto:obamamulondovictor@gmail.com"><img src="https://img.shields.io/badge/Email-obamamulondovictor%40gmail.com-0d1117?style=for-the-badge&logo=gmail&logoColor=00ff9c" alt="Email"/></a>
 <!-- CUSTOMIZE: LinkedIn -->
-<a href="https://www.linkedin.com/in/obama-mulondo-victor"><img src="https://img.shields.io/badge/LinkedIn-Connect-0d1117?style=for-the-badge&logo=linkedin&logoColor=00ff9c" alt="LinkedIn"/></a>
+<a href="https://github.com/obamamulondovictor-coder"><img src="https://img.shields.io/badge/LinkedIn-Connect-0d1117?style=for-the-badge&logo=linkedin&logoColor=00ff9c" alt="LinkedIn"/></a>
 <!-- CUSTOMIZE: Portfolio -->
 <a href="https://victor-co-rw.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-0d1117?style=for-the-badge&logo=vercel&logoColor=00ff9c" alt="Portfolio"/></a>
 
 <br/><br/>
 
 <!-- Live stats -->
-<img src="https://komarev.com/ghpvc/?username=OBAMAMULONDO&label=Profile%20Views&color=00ff9c&style=flat-square" alt="Profile views"/>
-<img src="https://img.shields.io/github/followers/OBAMAMULONDO?label=Followers&style=flat-square&color=00ff9c&labelColor=0d1117" alt="Followers"/>
+<img src="https://komarev.com/ghpvc/?username=obamamulondovictor-coder&label=Profile%20Views&color=00ff9c&style=flat-square" alt="Profile views"/>
+<img src="https://img.shields.io/github/followers/obamamulondovictor-coder?label=Followers&style=flat-square&color=00ff9c&labelColor=0d1117" alt="Followers"/>
 
 </div>
 
@@ -35,20 +35,20 @@
 
 ```text
 $ whoami
-Obama Mulondo Victor (Ni_Victor </>) — Software Developer | Web & Automation | Frontend Engineer
-Based in Kigali, Rwanda 🇷🇼
+Victor_dev.rw — Full-Stack Developer | Web Architectures & Secure Backend Systems
+Building from Rwanda 🇷🇼
 
 $ cat mission.txt
-Build clean, efficient web experiences —
-from responsive frontends and automation scripts to full web apps
-powered by modern web tech and AI.
+Build scalable web architectures and secure backend systems —
+from polished frontends to robust Node.js-powered services
+with clean code and practical design.
 
 $ cat focus.txt
-→ Web Development & Responsive UI
-→ Frontend Engineering (HTML/CSS/JS/TypeScript)
-→ Automation & Scripting (Python & AI)
-→ Clean UX, Smooth Animations & Performance
-→ Open Source & Continuous Learning
+→ Full-Stack Web Development
+→ Frontend Engineering (Vue/TypeScript/CSS)
+→ Backend Systems (Node.js / APIs)
+→ Secure, scalable web architectures
+→ Figma-to-code & product thinking
 ```
 
 <br/>
@@ -57,11 +57,11 @@ $ cat focus.txt
 
 ```bash
 $ whoami
-obama-mulondo-victor
+victor_dev.rw
 
 $ cat skills.txt
-HTML · CSS · JavaScript · TypeScript · Python
-AI Tools · Automation · Web Performance
+Vue · TypeScript · JavaScript · Node.js · HTML/CSS
+Figma · Supabase · Full-Stack Delivery
 
 $ ./build --project current
 [■■■■■■■■■■□□] compiling...
@@ -72,7 +72,7 @@ On branch main
 Your code is ahead of yesterday by 1 commit.
 
 $ systemctl status developer.service
-● developer.service - Obama Mulondo Victor
+● developer.service - Victor_dev.rw
    Active: active (running)
    Uptime: shipping code daily
 ```
@@ -82,16 +82,16 @@ $ systemctl status developer.service
 ## `03` TECH STACK
 
 <table>
-<tr><td><b>Frontend</b></td><td>HTML5 · CSS3 · JavaScript · TypeScript · Responsive UI</td></tr>
-<tr><td><b>Scripting & Automation</b></td><td>Python · AI-assisted workflows · Automation</td></tr>
-<tr><td><b>Focus</b></td><td>Clean UX · Smooth animations · Performance · Accessibility</td></tr>
-<tr><td><b>Languages</b></td><td>HTML · CSS · JavaScript · TypeScript · Python</td></tr>
-<tr><td><b>Tools & Workflow</b></td><td>Git · GitHub · VS Code · Linux · Vercel</td></tr>
+<tr><td><b>Frontend</b></td><td>Vue.js · TypeScript · JavaScript · HTML5 · CSS3</td></tr>
+<tr><td><b>Backend</b></td><td>Node.js · Express.js · Supabase · REST APIs</td></tr>
+<tr><td><b>Focus</b></td><td>Scalable architectures · Secure backends · Clean UI</td></tr>
+<tr><td><b>Languages</b></td><td>TypeScript · JavaScript · HTML · CSS · PHP (Blade/Laravel)</td></tr>
+<tr><td><b>Tools & Workflow</b></td><td>Git · GitHub · Figma · Vite · Linux</td></tr>
 </table>
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,javascript,typescript,python,git,github,linux,vscode,vercel&theme=dark&perline=10" alt="Tech stack icons"/>
+<img src="https://skillicons.dev/icons?i=vue,typescript,javascript,nodejs,express,html,css,supabase,figma,git,github,linux,vite&theme=dark&perline=10" alt="Tech stack icons"/>
 
 </div>
 
@@ -101,13 +101,13 @@ $ systemctl status developer.service
 
 <table align="center">
 <tr>
-<td align="center" width="200">🌐<br/><b>Web Development</b><br/><sub>Responsive, modern web apps</sub></td>
-<td align="center" width="200">🎨<br/><b>Frontend Engineering</b><br/><sub>Clean UI & smooth animations</sub></td>
-<td align="center" width="200">⚡<br/><b>Performance</b><br/><sub>Fast, efficient experiences</sub></td>
+<td align="center" width="200">🌐<br/><b>Full-Stack Development</b><br/><sub>End-to-end web applications</sub></td>
+<td align="center" width="200">🎨<br/><b>Frontend Engineering</b><br/><sub>Vue, TypeScript & clean UI</sub></td>
+<td align="center" width="200">⚙️<br/><b>Backend Systems</b><br/><sub>Node.js, Express & APIs</sub></td>
 </tr>
 <tr>
-<td align="center" width="200">🤖<br/><b>Automation & AI</b><br/><sub>Python scripting & AI workflows</sub></td>
-<td align="center" width="200">🧩<br/><b>Problem Solving</b><br/><sub>Practical, maintainable solutions</sub></td>
+<td align="center" width="200">🔒<br/><b>Secure Architecture</b><br/><sub>Reliable, scalable backends</sub></td>
+<td align="center" width="200">🧩<br/><b>Figma to Code</b><br/><sub>Design-driven implementation</sub></td>
 <td align="center" width="200">🚀<br/><b>Continuous Learning</b><br/><sub>Always building & improving</sub></td>
 </tr>
 </table>
@@ -117,21 +117,21 @@ $ systemctl status developer.service
 ## `05` BUILD MODE 🚀
 
 <div align="center">
-<img src="https://img.shields.io/badge/MODE-WEB%20%26%20AUTOMATION-00ff9c?style=for-the-badge&labelColor=0d1117" alt="Build mode"/>
+<img src="https://img.shields.io/badge/MODE-FULL--STACK%20BUILD-00ff9c?style=for-the-badge&labelColor=0d1117" alt="Build mode"/>
 </div>
 
 ```text
 > stack.current()
-["HTML", "CSS", "JavaScript", "TypeScript", "Python"]
+["Vue", "TypeScript", "Node.js", "Express", "Supabase"]
 
 > focus
-→ Responsive, accessible web interfaces
-→ Smooth animations & polished UX
-→ Automation scripts & AI-powered workflows
-→ Clean, maintainable code
+→ Scalable web architectures
+→ Secure backend systems & APIs
+→ Pixel-accurate Figma-to-code
+→ Clean, maintainable full-stack delivery
 ```
 
-Turning ideas into clean, efficient web experiences — one commit at a time.
+Moving pixels in Figma and managing data in Node.js — end to end.
 
 <br/>
 
@@ -139,7 +139,7 @@ Turning ideas into clean, efficient web experiences — one commit at a time.
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=OBAMAMULONDO&theme=react-dark&hide_border=true&bg_color=0d1117&color=00ff9c&line=00ff9c&point=ffffff" alt="Contribution activity graph" width="100%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=obamamulondovictor-coder&theme=react-dark&hide_border=true&bg_color=0d1117&color=00ff9c&line=00ff9c&point=ffffff" alt="Contribution activity graph" width="100%"/>
 
 </div>
 
@@ -149,12 +149,12 @@ Turning ideas into clean, efficient web experiences — one commit at a time.
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=OBAMAMULONDO&show_icons=true&theme=react&hide_border=true&bg_color=0d1117&title_color=00ff9c&icon_color=00ff9c&text_color=c9d1d9" alt="GitHub stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=OBAMAMULONDO&layout=compact&theme=react&hide_border=true&bg_color=0d1117&title_color=00ff9c&text_color=c9d1d9" alt="Top languages"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=obamamulondovictor-coder&show_icons=true&theme=react&hide_border=true&bg_color=0d1117&title_color=00ff9c&icon_color=00ff9c&text_color=c9d1d9" alt="GitHub stats"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=obamamulondovictor-coder&layout=compact&theme=react&hide_border=true&bg_color=0d1117&title_color=00ff9c&text_color=c9d1d9" alt="Top languages"/>
 
 <br/>
 
-<img src="https://streak-stats.demolab.com/?user=OBAMAMULONDO&theme=dark&hide_border=true&background=0D1117&ring=00ff9c&fire=00ff9c&currStreakLabel=00ff9c" alt="GitHub streak"/>
+<img src="https://streak-stats.demolab.com/?user=obamamulondovictor-coder&theme=dark&hide_border=true&background=0D1117&ring=00ff9c&fire=00ff9c&currStreakLabel=00ff9c" alt="GitHub streak"/>
 
 </div>
 
@@ -165,7 +165,7 @@ Turning ideas into clean, efficient web experiences — one commit at a time.
 <br/>
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=OBAMAMULONDO&theme=darkhub&no-frame=true&margin-w=8&column=6" alt="GitHub trophies"/>
+<img src="https://github-profile-trophy.vercel.app/?username=obamamulondovictor-coder&theme=darkhub&no-frame=true&margin-w=8&column=6" alt="GitHub trophies"/>
 
 </div>
 </details>
@@ -178,10 +178,10 @@ Turning ideas into clean, efficient web experiences — one commit at a time.
 $ git status
 
 Building:
-→ polished personal & portfolio web experiences
-→ automation tools with Python & AI
-→ responsive frontend projects
-→ experimental side projects
+→ scalable full-stack web applications
+→ secure Node.js/Express backends
+→ Vue + TypeScript frontends
+→ real-world school & product projects
 ```
 
 <sub><!-- CUSTOMIZE: Update the list above with your active projects --></sub>
@@ -195,36 +195,36 @@ Building:
 <tr>
 <td width="50%">
 
-**[victor.co.rw](https://github.com/OBAMAMULONDO/victor.co.rw)**
-<br/>Personal portfolio — responsive, secure web presence.
+**[Arduino_moist_fullStack](https://github.com/obamamulondovictor-coder/Arduino_moist_fullStack)**
+<br/>ESP32 IoT project with a full frontend-to-backend stack.
 <br/><br/>
-`TypeScript` `Web`
+`TypeScript` `IoT` `Full-Stack`
 
 </td>
 <td width="50%">
 
-**[track_master_ai](https://github.com/OBAMAMULONDO/track_master_ai)**
-<br/>Hackathon project for AI-powered tracking.
+**[Lycee-St-Marcel-De-Rukara](https://github.com/obamamulondovictor-coder/Lycee-St-Marcel-De-Rukara)**
+<br/>School website built with Vite + Vue.js and Supabase.
 <br/><br/>
-`TypeScript` `AI`
+`Vue` `Vite` `Supabase`
 
 </td>
 </tr>
 <tr>
 <td width="50%">
 
-**[chating](https://github.com/OBAMAMULONDO/chating)**
-<br/>Console-like chatting experience.
+**[MusicaRwanda](https://github.com/obamamulondovictor-coder/MusicaRwanda)**
+<br/>Rwandan music hosting platform.
 <br/><br/>
-`TypeScript`
+`Laravel` `PHP` `Express.js`
 
 </td>
 <td width="50%">
 
-**[obamamulondovictor](https://github.com/OBAMAMULONDO/obamamulondovictor)**
-<br/>UI-focused project built with Figma-driven design.
+**[victor.com](https://github.com/obamamulondovictor-coder/victor.com)**
+<br/>Modern Vue.js + Tailwind CSS learning/build project.
 <br/><br/>
-`HTML` `CSS` `UI`
+`Vue` `Tailwind CSS`
 
 </td>
 </tr>
@@ -236,10 +236,10 @@ Building:
 
 <div align="center">
 
-<a href="https://github.com/OBAMAMULONDO"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://github.com/obamamulondovictor-coder"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 <!-- CUSTOMIZE: LinkedIn -->
-<a href="https://www.linkedin.com/in/obama-mulondo-victor"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:obamamulondo6@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://github.com/obamamulondovictor-coder"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:obamamulondovictor@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <!-- CUSTOMIZE: Portfolio -->
 <a href="https://victor-co-rw.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
 <!-- CUSTOMIZE: Add X/Twitter or other socials here -->
@@ -255,7 +255,7 @@ Building:
 
 <sub>"Build. Break. Learn. Repeat."</sub>
 
-<sub>© Obama Mulondo Victor (OBAMAMULONDO)</sub>
+<sub>© Victor_dev.rw (obamamulondovictor-coder)</sub>
 
 ──────────────────────────────
 
