@@ -1,12 +1,12 @@
 <div align="center">
 
 <!-- CUSTOMIZE: Replace banner if desired -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1a1f29&height=180&section=header&text=VICTOR_DEV.RW&fontSize=42&fontColor=00ff9c&fontAlignY=40&animation=fadeIn&desc=Full-Stack%20Developer%20%7C%20Web%20Architectures%20%7C%20Secure%20Backends&descAlignY=62&descSize=16&descColor=8b949e" width="100%" alt="Victor_dev.rw banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0d1117,100:1a1f29&amp;height=180&amp;section=header&amp;text=VICTOR_DEV.RW&amp;fontSize=42&amp;fontColor=00ff9c&amp;fontAlignY=40&amp;animation=fadeIn&amp;desc=Full-Stack%20Developer%20%7C%20Web%20Architectures%20%7C%20Secure%20Backends&amp;descAlignY=62&amp;descSize=16&amp;descColor=8b949e" width="100%" alt="Victor_dev.rw banner" />
 
 <br/>
 
 <a href="https://github.com/obamamulondovictor-coder">
-  <img src="https://readme-typing-svg.demolab.com/?lines=Full-Stack+Developer;Web+Architect;Frontend+Engineer;Vue+%26+TypeScript;Node.js+Backends;Figma+to+Code;Creative+Problem+Solver&font=Fira+Code&center=true&width=560&height=45&color=00FF9C&vCenter=true&size=22&pause=1200&background=00000000" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com/?lines=Full-Stack+Developer;Web+Architect;Frontend+Engineer;Vue+%26+TypeScript;Node.js+Backends;Figma+to+Code;Creative+Problem+Solver&amp;font=Fira+Code&amp;center=true&amp;width=560&amp;height=45&amp;color=00FF9C&amp;vCenter=true&amp;size=22&amp;pause=1200&amp;background=00000000" alt="Typing animation" />
 </a>
 
 <sub>Building scalable web architectures and secure backend systems.</sub>
@@ -14,18 +14,18 @@
 <br/><br/>
 
 <!-- Social / contact badges -->
-<a href="https://github.com/obamamulondovictor-coder"><img src="https://img.shields.io/badge/GitHub-obamamulondovictor-coder-0d1117?style=for-the-badge&logo=github&logoColor=00ff9c" alt="GitHub"/></a>
-<a href="mailto:obamamulondovictor@gmail.com"><img src="https://img.shields.io/badge/Email-obamamulondovictor%40gmail.com-0d1117?style=for-the-badge&logo=gmail&logoColor=00ff9c" alt="Email"/></a>
+<a href="https://github.com/obamamulondovictor-coder"><img src="https://img.shields.io/badge/GitHub-obamamulondovictor-coder-0d1117?style=for-the-badge&amp;logo=github&amp;logoColor=00ff9c" alt="GitHub"/></a>
+<a href="mailto:obamamulondovictor@gmail.com"><img src="https://img.shields.io/badge/Email-obamamulondovictor%40gmail.com-0d1117?style=for-the-badge&amp;logo=gmail&amp;logoColor=00ff9c" alt="Email"/></a>
 <!-- CUSTOMIZE: LinkedIn -->
-<a href="https://github.com/obamamulondovictor-coder"><img src="https://img.shields.io/badge/LinkedIn-Connect-0d1117?style=for-the-badge&logo=linkedin&logoColor=00ff9c" alt="LinkedIn"/></a>
+<a href="https://github.com/obamamulondovictor-coder"><img src="https://img.shields.io/badge/LinkedIn-Connect-0d1117?style=for-the-badge&amp;logo=linkedin&amp;logoColor=00ff9c" alt="LinkedIn"/></a>
 <!-- CUSTOMIZE: Portfolio -->
-<a href="https://victor-co-rw.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-0d1117?style=for-the-badge&logo=vercel&logoColor=00ff9c" alt="Portfolio"/></a>
+<a href="https://victor-co-rw.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-0d1117?style=for-the-badge&amp;logo=vercel&amp;logoColor=00ff9c" alt="Portfolio"/></a>
 
 <br/><br/>
 
 <!-- Live stats -->
-<img src="https://komarev.com/ghpvc/?username=obamamulondovictor-coder&label=Profile%20Views&color=00ff9c&style=flat-square" alt="Profile views"/>
-<img src="https://img.shields.io/github/followers/obamamulondovictor-coder?label=Followers&style=flat-square&color=00ff9c&labelColor=0d1117" alt="Followers"/>
+<img src="https://komarev.com/ghpvc/?username=obamamulondovictor-coder&amp;label=Profile%20Views&amp;color=00ff9c&amp;style=flat-square" alt="Profile views"/>
+<img src="https://img.shields.io/github/followers/obamamulondovictor-coder?label=Followers&amp;style=flat-square&amp;color=00ff9c&amp;labelColor=0d1117" alt="Followers"/>
 
 </div>
 
@@ -91,7 +91,7 @@ $ systemctl status developer.service
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=vue,typescript,javascript,nodejs,express,html,css,supabase,figma,git,github,linux,vite&theme=dark&perline=10" alt="Tech stack icons"/>
+<img src="https://skillicons.dev/icons?i=vue,typescript,javascript,nodejs,express,html,css,supabase,figma,git,github,linux,vite&amp;theme=dark&amp;perline=10" alt="Tech stack icons"/>
 
 </div>
 
@@ -117,7 +117,7 @@ $ systemctl status developer.service
 ## `05` BUILD MODE 🚀
 
 <div align="center">
-<img src="https://img.shields.io/badge/MODE-FULL--STACK%20BUILD-00ff9c?style=for-the-badge&labelColor=0d1117" alt="Build mode"/>
+<img src="https://img.shields.io/badge/MODE-FULL--STACK%20BUILD-00ff9c?style=for-the-badge&amp;labelColor=0d1117" alt="Build mode"/>
 </div>
 
 ```text
@@ -139,7 +139,7 @@ Moving pixels in Figma and managing data in Node.js — end to end.
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=obamamulondovictor-coder&theme=react-dark&hide_border=true&bg_color=0d1117&color=00ff9c&line=00ff9c&point=ffffff" alt="Contribution activity graph" width="100%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=obamamulondovictor-coder&amp;theme=react-dark&amp;hide_border=true&amp;bg_color=0d1117&amp;color=00ff9c&amp;line=00ff9c&amp;point=ffffff" alt="Contribution activity graph" width="100%"/>
 
 </div>
 
@@ -149,12 +149,12 @@ Moving pixels in Figma and managing data in Node.js — end to end.
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=obamamulondovictor-coder&show_icons=true&theme=react&hide_border=true&bg_color=0d1117&title_color=00ff9c&icon_color=00ff9c&text_color=c9d1d9" alt="GitHub stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=obamamulondovictor-coder&layout=compact&theme=react&hide_border=true&bg_color=0d1117&title_color=00ff9c&text_color=c9d1d9" alt="Top languages"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=obamamulondovictor-coder&amp;show_icons=true&amp;theme=react&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=00ff9c&amp;icon_color=00ff9c&amp;text_color=c9d1d9" alt="GitHub stats"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=obamamulondovictor-coder&amp;layout=compact&amp;theme=react&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=00ff9c&amp;text_color=c9d1d9" alt="Top languages"/>
 
 <br/>
 
-<img src="https://streak-stats.demolab.com/?user=obamamulondovictor-coder&theme=dark&hide_border=true&background=0D1117&ring=00ff9c&fire=00ff9c&currStreakLabel=00ff9c" alt="GitHub streak"/>
+<img src="https://streak-stats.demolab.com/?user=obamamulondovictor-coder&amp;theme=dark&amp;hide_border=true&amp;background=0D1117&amp;ring=00ff9c&amp;fire=00ff9c&amp;currStreakLabel=00ff9c" alt="GitHub streak"/>
 
 </div>
 
@@ -165,7 +165,7 @@ Moving pixels in Figma and managing data in Node.js — end to end.
 <br/>
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=obamamulondovictor-coder&theme=darkhub&no-frame=true&margin-w=8&column=6" alt="GitHub trophies"/>
+<img src="https://github-profile-trophy.vercel.app/?username=obamamulondovictor-coder&amp;theme=darkhub&amp;no-frame=true&amp;margin-w=8&amp;column=6" alt="GitHub trophies"/>
 
 </div>
 </details>
@@ -236,14 +236,14 @@ Building:
 
 <div align="center">
 
-<a href="https://github.com/obamamulondovictor-coder"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://github.com/obamamulondovictor-coder"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub"/></a>
 <!-- CUSTOMIZE: LinkedIn -->
-<a href="https://github.com/obamamulondovictor-coder"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:obamamulondovictor@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://github.com/obamamulondovictor-coder"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:obamamulondovictor@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email"/></a>
 <!-- CUSTOMIZE: Portfolio -->
-<a href="https://victor-co-rw.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href="https://victor-co-rw.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Portfolio"/></a>
 <!-- CUSTOMIZE: Add X/Twitter or other socials here -->
-<!-- <a href="https://x.com/YOUR_HANDLE"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X/Twitter"/></a> -->
+<!-- <a href="https://x.com/YOUR_HANDLE"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&amp;logo=x&amp;logoColor=white" alt="X/Twitter"/></a> -->
 
 </div>
 
